@@ -1,1 +1,0 @@
-# heat_engine_ai_4
